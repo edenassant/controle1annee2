@@ -259,7 +259,7 @@ public class DevoirController implements Initializable {
         TreeItem<String> grandParentNode = parentNode.getParent();
 
 
-        if (grandParentNode != null && parentNode != null && parentNode.getParent() != null) { // selectedNode = Plat
+        if (grandParentNode != null && parentNode != null && parentNode.getParent() != null) {
             String nomCarte = parentNode.getParent().getValue();
             String nomMenu = parentNode.getValue();
             String nomPlat = selectedNode.getValue().split("   ")[0];
